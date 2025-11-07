@@ -1,0 +1,36 @@
+header{
+    text-align: center;
+    position:relative;
+    top:0%;
+}
+#coolimg{
+    float: right;
+    width:40%;
+}
+#articles23{
+    float: left;
+    width:30%;
+    background-color: rgb(86, 126, 179);
+    padding:auto;
+}
+footer{
+    position: fixed;
+    bottom:0%;
+    text-align: center;
+    background-color: rgba(133, 106, 106, 0.925);
+    width: 100%;
+}
+li{
+    float:left;
+    padding: 1% 15.5%;
+    list-style-type: none;
+}
+#navbar{
+    background-color: rgb(214, 81, 81);
+}
+li:nth-of-type(odd){
+    background-color: rgb(143, 135, 135);
+}
+p:nth-of-type(2){
+    color:rgb(75, 37, 72);
+}
